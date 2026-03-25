@@ -1,0 +1,45 @@
+[
+  {
+    "query_id": "q1",
+    "query": "What is the time complexity of binary search?",
+    "ground_truth":
+      ["Binary search has logarithmic time complexity", "The time complexity of binary search is O(log n)."],
+    "relevant_docs_id": ["doc102", "doc105", "doc110"]
+  },
+  {
+    "query_id": "q2",
+    "query": "Explain the difference between a stack and a queue.",
+    "ground_truth": [
+      "A stack uses LIFO order and a queue uses FIFO order",
+      "Stacks are Last-In-First-Out; queues are First-In-First-Out"
+    ],
+    "relevant_docs_id": ["doc202", "doc208", "doc209"]
+  },
+  {
+    "query_id": "q3",
+    "query": "How does a hash table handle collisions?",
+    "ground_truth": [
+      "By using chaining or open addressing",
+      "Collisions are resolved through techniques like chaining"
+    ],
+    "relevant_docs_id": ["doc305", "doc303", "doc301"]
+  },
+  {
+    "query_id": "q4",
+    "query": "What is dynamic programming?",
+    "ground_truth": [
+      "A method for solving problems by breaking them into subproblems and storing solutions",
+      "It avoids recomputation by storing results of subproblems"
+    ],
+    "relevant_docs_id": ["doc402", "doc401","doc499"]
+  },
+  {
+    "query_id": "q5",
+    "query": "Explain depth-first search algorithm.",
+    "ground_truth": [
+      "DFS explores as far as possible along each branch before backtracking",
+      "It uses a stack to explore graph nodes deeply first"
+    ],
+    "relevant_docs_id": ["doc502", "doc507", "doc511"]
+  }
+]

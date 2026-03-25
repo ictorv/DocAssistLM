@@ -1,0 +1,353 @@
+<!DOCTYPE html><html><head>
+      <title>project_documentation</title>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      
+      <link rel="stylesheet" href="file:///c:\Users\rajya\.vscode\extensions\shd101wyy.markdown-preview-enhanced-0.8.21\crossnote\dependencies\katex\katex.min.css">
+      
+      
+      
+      
+      
+      <style>
+      code[class*=language-],pre[class*=language-]{color:#333;background:0 0;font-family:Consolas,"Liberation Mono",Menlo,Courier,monospace;text-align:left;white-space:pre;word-spacing:normal;word-break:normal;word-wrap:normal;line-height:1.4;-moz-tab-size:8;-o-tab-size:8;tab-size:8;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:none;hyphens:none}pre[class*=language-]{padding:.8em;overflow:auto;border-radius:3px;background:#f5f5f5}:not(pre)>code[class*=language-]{padding:.1em;border-radius:.3em;white-space:normal;background:#f5f5f5}.token.blockquote,.token.comment{color:#969896}.token.cdata{color:#183691}.token.doctype,.token.macro.property,.token.punctuation,.token.variable{color:#333}.token.builtin,.token.important,.token.keyword,.token.operator,.token.rule{color:#a71d5d}.token.attr-value,.token.regex,.token.string,.token.url{color:#183691}.token.atrule,.token.boolean,.token.code,.token.command,.token.constant,.token.entity,.token.number,.token.property,.token.symbol{color:#0086b3}.token.prolog,.token.selector,.token.tag{color:#63a35c}.token.attr-name,.token.class,.token.class-name,.token.function,.token.id,.token.namespace,.token.pseudo-class,.token.pseudo-element,.token.url-reference .token.variable{color:#795da3}.token.entity{cursor:help}.token.title,.token.title .token.punctuation{font-weight:700;color:#1d3e81}.token.list{color:#ed6a43}.token.inserted{background-color:#eaffea;color:#55a532}.token.deleted{background-color:#ffecec;color:#bd2c00}.token.bold{font-weight:700}.token.italic{font-style:italic}.language-json .token.property{color:#183691}.language-markup .token.tag .token.punctuation{color:#333}.language-css .token.function,code.language-css{color:#0086b3}.language-yaml .token.atrule{color:#63a35c}code.language-yaml{color:#183691}.language-ruby .token.function{color:#333}.language-markdown .token.url{color:#795da3}.language-makefile .token.symbol{color:#795da3}.language-makefile .token.variable{color:#183691}.language-makefile .token.builtin{color:#0086b3}.language-bash .token.keyword{color:#0086b3}pre[data-line]{position:relative;padding:1em 0 1em 3em}pre[data-line] .line-highlight-wrapper{position:absolute;top:0;left:0;background-color:transparent;display:block;width:100%}pre[data-line] .line-highlight{position:absolute;left:0;right:0;padding:inherit 0;margin-top:1em;background:hsla(24,20%,50%,.08);background:linear-gradient(to right,hsla(24,20%,50%,.1) 70%,hsla(24,20%,50%,0));pointer-events:none;line-height:inherit;white-space:pre}pre[data-line] .line-highlight:before,pre[data-line] .line-highlight[data-end]:after{content:attr(data-start);position:absolute;top:.4em;left:.6em;min-width:1em;padding:0 .5em;background-color:hsla(24,20%,50%,.4);color:#f4f1ef;font:bold 65%/1.5 sans-serif;text-align:center;vertical-align:.3em;border-radius:999px;text-shadow:none;box-shadow:0 1px #fff}pre[data-line] .line-highlight[data-end]:after{content:attr(data-end);top:auto;bottom:.4em}html body{font-family:'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif;font-size:16px;line-height:1.6;color:#333;background-color:#fff;overflow:initial;box-sizing:border-box;word-wrap:break-word}html body>:first-child{margin-top:0}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{line-height:1.2;margin-top:1em;margin-bottom:16px;color:#000}html body h1{font-size:2.25em;font-weight:300;padding-bottom:.3em}html body h2{font-size:1.75em;font-weight:400;padding-bottom:.3em}html body h3{font-size:1.5em;font-weight:500}html body h4{font-size:1.25em;font-weight:600}html body h5{font-size:1.1em;font-weight:600}html body h6{font-size:1em;font-weight:600}html body h1,html body h2,html body h3,html body h4,html body h5{font-weight:600}html body h5{font-size:1em}html body h6{color:#5c5c5c}html body strong{color:#000}html body del{color:#5c5c5c}html body a:not([href]){color:inherit;text-decoration:none}html body a{color:#08c;text-decoration:none}html body a:hover{color:#00a3f5;text-decoration:none}html body img{max-width:100%}html body>p{margin-top:0;margin-bottom:16px;word-wrap:break-word}html body>ol,html body>ul{margin-bottom:16px}html body ol,html body ul{padding-left:2em}html body ol.no-list,html body ul.no-list{padding:0;list-style-type:none}html body ol ol,html body ol ul,html body ul ol,html body ul ul{margin-top:0;margin-bottom:0}html body li{margin-bottom:0}html body li.task-list-item{list-style:none}html body li>p{margin-top:0;margin-bottom:0}html body .task-list-item-checkbox{margin:0 .2em .25em -1.8em;vertical-align:middle}html body .task-list-item-checkbox:hover{cursor:pointer}html body blockquote{margin:16px 0;font-size:inherit;padding:0 15px;color:#5c5c5c;background-color:#f0f0f0;border-left:4px solid #d6d6d6}html body blockquote>:first-child{margin-top:0}html body blockquote>:last-child{margin-bottom:0}html body hr{height:4px;margin:32px 0;background-color:#d6d6d6;border:0 none}html body table{margin:10px 0 15px 0;border-collapse:collapse;border-spacing:0;display:block;width:100%;overflow:auto;word-break:normal;word-break:keep-all}html body table th{font-weight:700;color:#000}html body table td,html body table th{border:1px solid #d6d6d6;padding:6px 13px}html body dl{padding:0}html body dl dt{padding:0;margin-top:16px;font-size:1em;font-style:italic;font-weight:700}html body dl dd{padding:0 16px;margin-bottom:16px}html body code{font-family:Menlo,Monaco,Consolas,'Courier New',monospace;font-size:.85em;color:#000;background-color:#f0f0f0;border-radius:3px;padding:.2em 0}html body code::after,html body code::before{letter-spacing:-.2em;content:'\00a0'}html body pre>code{padding:0;margin:0;word-break:normal;white-space:pre;background:0 0;border:0}html body .highlight{margin-bottom:16px}html body .highlight pre,html body pre{padding:1em;overflow:auto;line-height:1.45;border:#d6d6d6;border-radius:3px}html body .highlight pre{margin-bottom:0;word-break:normal}html body pre code,html body pre tt{display:inline;max-width:initial;padding:0;margin:0;overflow:initial;line-height:inherit;word-wrap:normal;background-color:transparent;border:0}html body pre code:after,html body pre code:before,html body pre tt:after,html body pre tt:before{content:normal}html body blockquote,html body dl,html body ol,html body p,html body pre,html body ul{margin-top:0;margin-bottom:16px}html body kbd{color:#000;border:1px solid #d6d6d6;border-bottom:2px solid #c7c7c7;padding:2px 4px;background-color:#f0f0f0;border-radius:3px}@media print{html body{background-color:#fff}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{color:#000;page-break-after:avoid}html body blockquote{color:#5c5c5c}html body pre{page-break-inside:avoid}html body table{display:table}html body img{display:block;max-width:100%;max-height:100%}html body code,html body pre{word-wrap:break-word;white-space:pre}}.markdown-preview{width:100%;height:100%;box-sizing:border-box}.markdown-preview ul{list-style:disc}.markdown-preview ul ul{list-style:circle}.markdown-preview ul ul ul{list-style:square}.markdown-preview ol{list-style:decimal}.markdown-preview ol ol,.markdown-preview ul ol{list-style-type:lower-roman}.markdown-preview ol ol ol,.markdown-preview ol ul ol,.markdown-preview ul ol ol,.markdown-preview ul ul ol{list-style-type:lower-alpha}.markdown-preview .newpage,.markdown-preview .pagebreak{page-break-before:always}.markdown-preview pre.line-numbers{position:relative;padding-left:3.8em;counter-reset:linenumber}.markdown-preview pre.line-numbers>code{position:relative}.markdown-preview pre.line-numbers .line-numbers-rows{position:absolute;pointer-events:none;top:1em;font-size:100%;left:0;width:3em;letter-spacing:-1px;border-right:1px solid #999;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}.markdown-preview pre.line-numbers .line-numbers-rows>span{pointer-events:none;display:block;counter-increment:linenumber}.markdown-preview pre.line-numbers .line-numbers-rows>span:before{content:counter(linenumber);color:#999;display:block;padding-right:.8em;text-align:right}.markdown-preview .mathjax-exps .MathJax_Display{text-align:center!important}.markdown-preview:not([data-for=preview]) .code-chunk .code-chunk-btn-group{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .status{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .output-div{margin-bottom:16px}.markdown-preview .md-toc{padding:0}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link div,.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}.markdown-preview .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}.scrollbar-style::-webkit-scrollbar{width:8px}.scrollbar-style::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}.scrollbar-style::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,.66);border:4px solid rgba(150,150,150,.66);background-clip:content-box}html body[for=html-export]:not([data-presentation-mode]){position:relative;width:100%;height:100%;top:0;left:0;margin:0;padding:0;overflow:auto}html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{position:relative;top:0;min-height:100vh}@media screen and (min-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em calc(50% - 457px + 2em)}}@media screen and (max-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{font-size:14px!important;padding:1em}}@media print{html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{display:none}}html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{position:fixed;bottom:8px;left:8px;font-size:28px;cursor:pointer;color:inherit;z-index:99;width:32px;text-align:center;opacity:.4}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] #sidebar-toc-btn{opacity:1}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc{position:fixed;top:0;left:0;width:300px;height:100%;padding:32px 0 48px 0;font-size:14px;box-shadow:0 0 4px rgba(150,150,150,.33);box-sizing:border-box;overflow:auto;background-color:inherit}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar{width:8px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,.66);border:4px solid rgba(150,150,150,.66);background-clip:content-box}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc a{text-decoration:none}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc{padding:0 16px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link div,html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{left:300px;width:calc(100% - 300px);padding:2em calc(50% - 457px - 300px / 2);margin:0;box-sizing:border-box}@media screen and (max-width:1274px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{width:100%}}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .markdown-preview{left:50%;transform:translateX(-50%)}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .md-sidebar-toc{display:none}
+/* Please visit the URL below for more information: */
+/*   https://shd101wyy.github.io/markdown-preview-enhanced/#/customize-css */
+
+      </style>
+      <script type="text/javascript">
+  document.addEventListener("DOMContentLoaded", function () {
+    // your code here
+  });
+</script>
+    </head>
+    <body for="html-export">
+      <div class="crossnote markdown-preview  ">
+      
+<h1 id="infrastructure-documentation-assistant--rag-evaluation-pipeline">Infrastructure Documentation Assistant — RAG Evaluation Pipeline </h1>
+<h2 id="overview">Overview </h2>
+<p>This project builds a <strong>Retrieval-Augmented Generation (RAG)</strong> system designed to help developers<br>
+quickly discover and configure cloud infrastructure resources — Terraform modules, Helm charts,<br>
+and Infrastructure-as-Code (IaC) patterns — from a large corpus of internal documentation.</p>
+<p>The system is evaluated end-to-end using two metrics:</p>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Recall@3</strong></td>
+<td>Verifies that the correct document appears in the top-3 retrieved results</td>
+</tr>
+<tr>
+<td><strong>Exact Match</strong></td>
+<td>Measures how closely the generated answer matches the known ground-truth answer</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="project-structure">Project Structure </h2>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>project-root/
+│
+├── src/                        # ⚠️ ALL core modules live here — do NOT place them at root
+│   ├── __init__.py
+│   ├── tfidf_encoder.py        # TF-IDF vectorization of documents
+│   ├── faiss_index.py          # FAISS-based vector index &amp; similarity search
+│   ├── assistant.py            # LLM-based answer generation
+│   └── pipeline_evaluator.py  # Evaluation metrics (Exact Match, Recall@K)
+│
+├── data/
+│   ├── documents.json          # Corpus of infrastructure documents
+│   └── evaluation_data.json    # Query/ground-truth pairs for evaluation
+│
+├── app.py                      # Streamlit UI — orchestrates the full pipeline
+├── requirements.txt
+└── rag_app.log
+</code></pre><blockquote>
+<p>⚠️ <strong>Critical:</strong> <code>tfidf_encoder</code>, <code>faiss_index</code>, <code>assistant</code>, and <code>pipeline_evaluator</code> are<br>
+<strong>all contained within the <code>src/</code> package only</strong>. They do not exist as standalone files at<br>
+the project root. Always import them as <code>from src.&lt;module&gt; import &lt;Class&gt;</code>.</p>
+</blockquote>
+<hr>
+<h2 id="pipeline-architecture">Pipeline Architecture </h2>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>User Query
+    │
+    ▼
+[1. TF-IDF Encoding]     ← src/tfidf_encoder.py
+    │  Converts query into a TF-IDF vector
+    ▼
+[2. FAISS Retrieval]     ← src/faiss_index.py
+    │  Finds top-K most similar document vectors (cosine similarity)
+    ▼
+[3. Answer Generation]   ← src/assistant.py
+    │  Sends query + retrieved docs to an LLM (GPT-4o via LangChain)
+    ▼
+[4. Evaluation]          ← src/pipeline_evaluator.py
+    │  Scores the answer with Exact Match and Recall@K
+    ▼
+Streamlit UI             ← app.py  (imports all four from src/)
+</code></pre><hr>
+<h2 id="module-by-module-implementation-guide">Module-by-Module Implementation Guide </h2>
+<h3 id="1-srctfidf_encoderpy--tf-idf-document-encoder">1. <code>src/tfidf_encoder.py</code> — TF-IDF Document Encoder </h3>
+<blockquote>
+<p>📁 File location: <code>src/tfidf_encoder.py</code> — <strong>not</strong> at project root.</p>
+</blockquote>
+<p><strong>Purpose:</strong> Converts raw text documents into numerical TF-IDF feature vectors that can be<br>
+stored in a FAISS index and used for similarity search.</p>
+<h4 id="class-tfidfencoder">Class: <code>tfidfEncoder</code> </h4>
+<pre data-role="codeBlock" data-info="python" class="language-python python"><code><span class="token comment"># Correct import — always use the src. prefix</span>
+<span class="token keyword keyword-from">from</span> src<span class="token punctuation">.</span>tfidf_encoder <span class="token keyword keyword-import">import</span> tfidfEncoder
+</code></pre><h4 id="methods-to-implement">Methods to Implement </h4>
+<hr>
+<h5 id="validate_docsdocuments"><code>validate_docs(documents)</code> </h5>
+<p>Validates the structure of the input document list before encoding.</p>
+<p><strong>Input:</strong></p>
+<pre data-role="codeBlock" data-info="python" class="language-python python"><code>documents <span class="token operator">=</span> <span class="token punctuation">[</span>
+    <span class="token punctuation">{</span><span class="token string">"doc_id"</span><span class="token punctuation">:</span> <span class="token string">"doc1"</span><span class="token punctuation">,</span> <span class="token string">"content"</span><span class="token punctuation">:</span> <span class="token string">"Binary search runs in O(log n) time."</span><span class="token punctuation">}</span><span class="token punctuation">,</span>
+    <span class="token punctuation">{</span><span class="token string">"doc_id"</span><span class="token punctuation">:</span> <span class="token string">"doc2"</span><span class="token punctuation">,</span> <span class="token string">"content"</span><span class="token punctuation">:</span> <span class="token string">"Quick sort has O(n log n) average complexity."</span><span class="token punctuation">}</span>
+<span class="token punctuation">]</span>
+</code></pre><p><strong>Validation Rules:</strong></p>
+<ul>
+<li><code>documents</code> must be a Python <code>list</code></li>
+<li>Every item must be a <code>dict</code></li>
+<li>Every <code>dict</code> must contain both <code>"doc_id"</code> and <code>"content"</code> keys</li>
+</ul>
+<p><strong>Raises:</strong> <code>ValueError</code> if not a list or items are not dicts; <code>KeyError</code> if keys are missing.</p>
+<hr>
+<h5 id="fit_transformdocuments--tupleliststr-npndarray"><code>fit_transform(documents) → Tuple[List[str], np.ndarray]</code> </h5>
+<p>Fits the TF-IDF vectorizer on all document contents and returns their vector representations.<br>
+Call <code>validate_docs()</code> internally before fitting.</p>
+<p><strong>Returns:</strong></p>
+<ul>
+<li><code>doc_ids</code>: A list of all document ID strings (preserving input order)</li>
+<li><code>vectors</code>: A 2D NumPy array of shape <code>(num_docs, num_features)</code></li>
+</ul>
+<p><strong>Example:</strong></p>
+<pre data-role="codeBlock" data-info="python" class="language-python python"><code>encoder <span class="token operator">=</span> tfidfEncoder<span class="token punctuation">(</span><span class="token punctuation">)</span>
+doc_ids<span class="token punctuation">,</span> vectors <span class="token operator">=</span> encoder<span class="token punctuation">.</span>fit_transform<span class="token punctuation">(</span>documents<span class="token punctuation">)</span>
+<span class="token comment"># doc_ids → ["doc1", "doc2"]</span>
+<span class="token comment"># vectors → np.ndarray of shape (2, vocab_size)</span>
+</code></pre><hr>
+<h5 id="transformdocuments-liststr--npndarray"><code>transform(documents: List[str]) → np.ndarray</code> </h5>
+<p>Transforms new raw text strings into TF-IDF vectors <strong>using the already-fitted vectorizer</strong>.<br>
+Used at query time to encode user queries.</p>
+<p><strong>Raises:</strong> <code>ValueError</code> if <code>fit_transform()</code> has not been called yet.</p>
+<p><strong>Example:</strong></p>
+<pre data-role="codeBlock" data-info="python" class="language-python python"><code>query_vector <span class="token operator">=</span> encoder<span class="token punctuation">.</span>transform<span class="token punctuation">(</span><span class="token punctuation">[</span><span class="token string">"What is the time complexity of binary search?"</span><span class="token punctuation">]</span><span class="token punctuation">)</span>
+<span class="token comment"># Returns: np.ndarray of shape (1, vocab_size)</span>
+</code></pre><hr>
+<h3 id="2-srcfaiss_indexpy--faiss-vector-index">2. <code>src/faiss_index.py</code> — FAISS Vector Index </h3>
+<blockquote>
+<p>📁 File location: <code>src/faiss_index.py</code> — <strong>not</strong> at project root.</p>
+</blockquote>
+<p><strong>Purpose:</strong> Stores document vectors in a FAISS index and retrieves the most semantically<br>
+similar documents for a given query vector using <strong>cosine similarity</strong>.</p>
+<p>Uses <code>faiss.IndexFlatIP</code> (Inner Product), which computes cosine similarity when vectors<br>
+are L2-normalized beforehand.</p>
+<h4 id="class-faissindexer">Class: <code>faissIndexer</code> </h4>
+<pre data-role="codeBlock" data-info="python" class="language-python python"><code><span class="token comment"># Correct import — always use the src. prefix</span>
+<span class="token keyword keyword-from">from</span> src<span class="token punctuation">.</span>faiss_index <span class="token keyword keyword-import">import</span> faissIndexer
+</code></pre><h4 id="methods-to-implement-1">Methods to Implement </h4>
+<hr>
+<h5 id="build_indexvectors-doc_ids-documents"><code>build_index(vectors, doc_ids, documents)</code> </h5>
+<p>Builds the FAISS index from TF-IDF vectors. Internally populates:</p>
+<ul>
+<li><code>self.index</code> — the FAISS <code>IndexFlatIP</code> object</li>
+<li><code>self.doc_map</code> — ordered list of doc IDs (same order as vectors)</li>
+<li><code>self.doc_id_to_content</code> — dict mapping each <code>doc_id</code> → <code>content</code> string</li>
+</ul>
+<p><strong>Steps:</strong></p>
+<ol>
+<li>Convert <code>vectors</code> to <code>float32</code></li>
+<li>L2-normalize each vector: <code>faiss.normalize_L2(vectors)</code></li>
+<li>Create index: <code>faiss.IndexFlatIP(dimension)</code></li>
+<li>Add vectors to index</li>
+<li>Populate <code>doc_map</code> and <code>doc_id_to_content</code></li>
+</ol>
+<p><strong>Raises:</strong> <code>ValueError</code> if <code>vectors</code>, <code>doc_ids</code>, and <code>documents</code> have inconsistent lengths.</p>
+<hr>
+<h5 id="searchquery_vector-top_k5--tupleliststr-liststr"><code>search(query_vector, top_k=5) → Tuple[List[str], List[str]]</code> </h5>
+<p>Searches the FAISS index and returns the top-K most similar documents.</p>
+<p><strong>Steps:</strong></p>
+<ol>
+<li>Convert <code>query_vector</code> to <code>float32</code> and L2-normalize it</li>
+<li>Run <code>self.index.search(query_vector, top_k)</code></li>
+<li>Map returned indices → <code>doc_ids</code> using <code>self.doc_map</code></li>
+<li>Map <code>doc_ids</code> → content strings using <code>self.doc_id_to_content</code></li>
+</ol>
+<p><strong>Returns:</strong></p>
+<ul>
+<li><code>contents</code>: List of document text strings (ranked by similarity)</li>
+<li><code>doc_ids</code>: Corresponding list of document ID strings</li>
+</ul>
+<p><strong>Raises:</strong> <code>AttributeError</code> if index is not yet built; <code>ValueError</code> if <code>doc_map</code> is empty.</p>
+<p><strong>Example:</strong></p>
+<pre data-role="codeBlock" data-info="python" class="language-python python"><code>indexer <span class="token operator">=</span> faissIndexer<span class="token punctuation">(</span><span class="token punctuation">)</span>
+indexer<span class="token punctuation">.</span>build_index<span class="token punctuation">(</span>vectors<span class="token punctuation">,</span> doc_ids<span class="token punctuation">,</span> documents<span class="token punctuation">)</span>
+
+contents<span class="token punctuation">,</span> ids <span class="token operator">=</span> indexer<span class="token punctuation">.</span>search<span class="token punctuation">(</span>query_vector<span class="token punctuation">,</span> top_k<span class="token operator">=</span><span class="token number">3</span><span class="token punctuation">)</span>
+<span class="token comment"># contents → ["Binary search is an efficient...", ...]</span>
+<span class="token comment"># ids      → ["doc102", ...]</span>
+</code></pre><hr>
+<h3 id="3-srcassistantpy--llm-answer-generator">3. <code>src/assistant.py</code> — LLM Answer Generator </h3>
+<blockquote>
+<p>📁 File location: <code>src/assistant.py</code> — <strong>not</strong> at project root.</p>
+</blockquote>
+<p><strong>Purpose:</strong> Takes the user query and the top-K retrieved document chunks, constructs<br>
+a prompt, and calls an LLM (via LangChain's <code>ChatOpenAI</code>) to generate a grounded answer.</p>
+<h4 id="class-assistant">Class: <code>assistant</code> </h4>
+<pre data-role="codeBlock" data-info="python" class="language-python python"><code><span class="token comment"># Correct import — always use the src. prefix</span>
+<span class="token keyword keyword-from">from</span> src<span class="token punctuation">.</span>assistant <span class="token keyword keyword-import">import</span> assistant
+</code></pre><p><strong>Default model:</strong> <code>gpt-4o</code> with <code>temperature=0.2</code></p>
+<h4 id="method-to-implement">Method to Implement </h4>
+<hr>
+<h5 id="generate_answerquery-documents--str"><code>generate_answer(query, documents) → str</code> </h5>
+<p>Constructs a prompt using the retrieved documents as context and invokes the LLM.</p>
+<p><strong>Recommended Prompt Pattern:</strong></p>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>You are a helpful assistant. Use only the provided context to answer the question.
+
+Context:
+&lt;doc 1 content&gt;
+&lt;doc 2 content&gt;
+&lt;doc 3 content&gt;
+
+Question: &lt;user query&gt;
+Answer:
+</code></pre><p><strong>Returns:</strong> The LLM's response as a plain string.</p>
+<p><strong>Error Handling:</strong> Must <strong>not</strong> raise exceptions. If the LLM call fails (e.g., invalid API key,<br>
+network error), return a string like:</p>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>"[ERROR] Failed to generate answer: &lt;error message&gt;"
+</code></pre><hr>
+<h3 id="4-srcpipeline_evaluatorpy--evaluation-metrics">4. <code>src/pipeline_evaluator.py</code> — Evaluation Metrics </h3>
+<blockquote>
+<p>📁 File location: <code>src/pipeline_evaluator.py</code> — <strong>not</strong> at project root.</p>
+</blockquote>
+<p><strong>Purpose:</strong> Evaluates RAG pipeline quality by comparing generated answers against<br>
+ground-truth references using normalized text comparison and cosine similarity.</p>
+<h4 id="class-evaluationmetrics">Class: <code>evaluationMetrics</code> </h4>
+<pre data-role="codeBlock" data-info="python" class="language-python python"><code><span class="token comment"># Correct import — always use the src. prefix</span>
+<span class="token keyword keyword-from">from</span> src<span class="token punctuation">.</span>pipeline_evaluator <span class="token keyword keyword-import">import</span> evaluationMetrics
+metrics <span class="token operator">=</span> evaluationMetrics<span class="token punctuation">(</span>encoder<span class="token punctuation">,</span> similarity_threshold<span class="token operator">=</span><span class="token number">0.3</span><span class="token punctuation">)</span>
+</code></pre><p>Uses <strong>spaCy</strong> (<code>en_core_web_sm</code>) for linguistic normalization.</p>
+<h4 id="methods-to-implement-2">Methods to Implement </h4>
+<hr>
+<h5 id="normalize_answeranswer-str--str"><code>normalize_answer(answer: str) → str</code> </h5>
+<p>Normalizes raw text for reliable comparison. Apply these steps <strong>in order</strong>:</p>
+<ol>
+<li><strong>Lowercase</strong> the entire string</li>
+<li><strong>Remove stopwords</strong> (use spaCy's default English stopword list)</li>
+<li><strong>Strip punctuation</strong> from tokens</li>
+<li><strong>Collapse whitespace</strong> — reduce any sequence of spaces to a single space and strip</li>
+</ol>
+<p><strong>Example:</strong></p>
+<pre data-role="codeBlock" data-info="python" class="language-python python"><code>normalize_answer<span class="token punctuation">(</span><span class="token string">"The time complexity of Binary Search is O(log n)!"</span><span class="token punctuation">)</span>
+<span class="token comment"># → "time complexity binary search o log n"</span>
+</code></pre><hr>
+<h5 id="exact_matchpredicted_answer-ground_truth_answers--float"><code>exact_match(predicted_answer, ground_truth_answers) → float</code> </h5>
+<p>Computes a word-level overlap score between the predicted answer and each ground truth.<br>
+Returns the <strong>maximum</strong> score across all ground truths.</p>
+<p><strong>Algorithm:</strong></p>
+<ol>
+<li>Normalize both predicted and each ground truth string</li>
+<li>Tokenize into word lists using spaCy</li>
+<li>Count word-level matches using <code>collections.Counter</code> intersection</li>
+<li>Score = <code>sum(matched_counts) / max(len(predicted_tokens), len(gt_tokens))</code></li>
+<li>Return the maximum score across all ground truths</li>
+</ol>
+<p><strong>Returns:</strong> A float in <code>[0.0, 1.0]</code></p>
+<p><strong>Example:</strong></p>
+<pre data-role="codeBlock" data-info="python" class="language-python python"><code>predicted <span class="token operator">=</span> <span class="token string">"The time complexity of binary search is O(log n)."</span>
+ground_truths <span class="token operator">=</span> <span class="token punctuation">[</span><span class="token string">"The time complexity of binary search is O(log n)"</span><span class="token punctuation">]</span>
+metrics<span class="token punctuation">.</span>exact_match<span class="token punctuation">(</span>predicted<span class="token punctuation">,</span> ground_truths<span class="token punctuation">)</span>
+<span class="token comment"># → 1.0</span>
+</code></pre><hr>
+<h5 id="compute_similarityground_truths-retrieved_chunks--listfloat"><code>compute_similarity(ground_truths, retrieved_chunks) → List[float]</code> </h5>
+<p>Computes the <strong>maximum cosine similarity</strong> between each ground truth and all retrieved chunks.</p>
+<p><strong>Algorithm:</strong></p>
+<ol>
+<li>Encode all <code>ground_truths</code> and all <code>retrieved_chunks</code> using <code>self.encoder.transform()</code></li>
+<li>Compute pairwise cosine similarity matrix using <code>sklearn.metrics.pairwise.cosine_similarity</code></li>
+<li>For each ground truth row, record the <strong>maximum</strong> similarity score across all chunk columns</li>
+</ol>
+<p><strong>Returns:</strong> A list of floats (one per ground truth), each in <code>[0.0, 1.0]</code></p>
+<hr>
+<h5 id="recall_at_kground_truths-retrieved_chunks-k--float"><code>recall_at_k(ground_truths, retrieved_chunks, k) → float</code> </h5>
+<p>Measures what fraction of ground truths are covered by the top-K retrieved chunks.</p>
+<p><strong>Algorithm:</strong></p>
+<ol>
+<li>Take only the first <code>k</code> items from <code>retrieved_chunks</code></li>
+<li>Call <code>compute_similarity(ground_truths, retrieved_chunks[:k])</code></li>
+<li>Count how many ground truths have a similarity score <code>≥ self.similarity_threshold</code></li>
+<li><code>Recall@K = matched_count / len(ground_truths)</code></li>
+</ol>
+<p><strong>Returns:</strong> A float in <code>[0.0, 1.0]</code></p>
+<p><strong>Example:</strong></p>
+<pre data-role="codeBlock" data-info="python" class="language-python python"><code>recall <span class="token operator">=</span> metrics<span class="token punctuation">.</span>recall_at_k<span class="token punctuation">(</span>
+    ground_truths<span class="token operator">=</span><span class="token punctuation">[</span><span class="token string">"The time complexity of binary search is O(log n)"</span><span class="token punctuation">]</span><span class="token punctuation">,</span>
+    retrieved_chunks<span class="token operator">=</span><span class="token punctuation">[</span><span class="token string">"Binary search runs in O(log n)..."</span><span class="token punctuation">]</span><span class="token punctuation">,</span>
+    k<span class="token operator">=</span><span class="token number">3</span>
+<span class="token punctuation">)</span>
+<span class="token comment"># → 1.0</span>
+</code></pre><hr>
+<h2 id="end-to-end-example">End-to-End Example </h2>
+<h3 id="input-documents-datadocumentsjson">Input Documents (<code>data/documents.json</code>) </h3>
+<pre data-role="codeBlock" data-info="json" class="language-json json"><code><span class="token punctuation">[</span>
+  <span class="token punctuation">{</span>
+    <span class="token property">"doc_id"</span><span class="token operator">:</span> <span class="token string">"doc102"</span><span class="token punctuation">,</span>
+    <span class="token property">"content"</span><span class="token operator">:</span> <span class="token string">"Binary search is an efficient algorithm for finding a target value within a sorted array. The time complexity of binary search is O(log n)."</span>
+  <span class="token punctuation">}</span><span class="token punctuation">,</span>
+  <span class="token punctuation">{</span>
+    <span class="token property">"doc_id"</span><span class="token operator">:</span> <span class="token string">"doc2"</span><span class="token punctuation">,</span>
+    <span class="token property">"content"</span><span class="token operator">:</span> <span class="token string">"In binary search, the middle element is compared to the target value."</span>
+  <span class="token punctuation">}</span>
+<span class="token punctuation">]</span>
+</code></pre><h3 id="evaluation-sample-dataevaluation_datajson">Evaluation Sample (<code>data/evaluation_data.json</code>) </h3>
+<pre data-role="codeBlock" data-info="json" class="language-json json"><code><span class="token punctuation">{</span>
+  <span class="token property">"query_id"</span><span class="token operator">:</span> <span class="token string">"q1"</span><span class="token punctuation">,</span>
+  <span class="token property">"query"</span><span class="token operator">:</span> <span class="token string">"What is the time complexity of binary search?"</span><span class="token punctuation">,</span>
+  <span class="token property">"relevant_docs_id"</span><span class="token operator">:</span> <span class="token punctuation">[</span><span class="token string">"doc102"</span><span class="token punctuation">]</span><span class="token punctuation">,</span>
+  <span class="token property">"ground_truth"</span><span class="token operator">:</span> <span class="token punctuation">[</span><span class="token string">"The time complexity of binary search is O(log n)"</span><span class="token punctuation">]</span>
+<span class="token punctuation">}</span>
+</code></pre><h3 id="expected-output">Expected Output </h3>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>Recall@3:    1.0
+Exact Match: 1.0
+Answer:      "The time complexity of binary search is O(log n)."
+</code></pre><hr>
+<h2 id="running-the-application">Running the Application </h2>
+<h3 id="install-dependencies">Install Dependencies </h3>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code>pip <span class="token function">install</span> <span class="token parameter variable">-r</span> requirements.txt
+python <span class="token parameter variable">-m</span> spacy download en_core_web_sm
+</code></pre><h3 id="set-api-key">Set API Key </h3>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code><span class="token builtin class-name">export</span> <span class="token assign-left variable">OPENAI_API_KEY</span><span class="token operator">=</span><span class="token string">"your-api-key-here"</span>
+</code></pre><h3 id="launch-streamlit-app">Launch Streamlit App </h3>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code>streamlit run app.py
+</code></pre><hr>
+<h2 id="key-implementation-notes">Key Implementation Notes </h2>
+<ul>
+<li><strong>All four modules live exclusively in <code>src/</code></strong> — never create or edit them at the project root.<br>
+Always import as <code>from src.tfidf_encoder import tfidfEncoder</code>, <code>from src.faiss_index import faissIndexer</code>, etc.</li>
+<li><strong>L2 Normalization is mandatory</strong> before adding vectors to <code>IndexFlatIP</code>. Without it,<br>
+inner product does not equal cosine similarity.</li>
+<li><strong><code>fit_transform()</code> must be called before <code>transform()</code></strong>. The encoder sets<br>
+<code>self.fitted = True</code> only after fitting; check this flag in <code>transform()</code>.</li>
+<li><strong><code>generate_answer()</code> must never raise</strong> — catch all exceptions and return an error string.</li>
+<li><strong><code>normalize_answer()</code> drives both metrics</strong> — ensure stopwords and punctuation are<br>
+removed consistently before any token-level comparison.</li>
+<li><strong><code>similarity_threshold</code> defaults to <code>0.3</code></strong> in <code>evaluationMetrics</code>. A retrieved chunk<br>
+counts as a hit only if its cosine similarity with any ground truth meets this threshold.</li>
+</ul>
+
+      </div>
+      
+      
+    
+    
+    
+    
+    
+    
+  
+    </body></html>
